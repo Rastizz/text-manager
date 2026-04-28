@@ -1,0 +1,7 @@
+# Text Manager C++
+
+Console text manager: ls, cd, mkdir, rm, cat.
+
+## Setup
+make && ./fm
+
